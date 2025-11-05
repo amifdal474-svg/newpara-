@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEWPARA - Parapharmacie & Bien-être</title>
+    <!-- Load Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom font and base styles */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #ffffff; /* Base Blanche */
+            color: #1f2937; /* Gris-800 pour texte foncé */
+            scroll-behavior: smooth;
+        }
+
+        /* Couleur d'accent Vert Froid/Sarcelle (Teal-400) */
+        .text-accent { color: #2dd4bf; } /* Teal-400 */
+        .bg-accent { background-color: #2dd4bf; } /* Teal-400 */
+        .border-accent { border-color: #2dd4bf; } /* Teal-400 */
+        .hover-bg-accent:hover { background-color: #14b8a6; } /* Teal-500 pour le survol */
+
+        /* Hero background placeholder (Clean, medical, and soothing look) */
+        .hero-bg {
+            /* Utilisation d'une image propre sur le thème du bien-être, avec le nouvel accent vert froid */
+            background-image: url('https://placehold.co/1200x800/e6fffa/2dd4bf?text=BIEN-ETRE+ET+SANTE');
+            background-size: cover;
+            background-position: center;
+        }
+
+        /* Animation pour les cartes de produits */
+        .product-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .product-card:hover {
+            transform: translateY(-5px);
+            /* Ombre portée avec la couleur d'accent vert froid */
+            box-shadow: 0 10px 15px -3px rgba(45, 212, 191, 0.2), 0 4px 6px -2px rgba(45, 212, 191, 0.1);
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Navigation Bar (White/Light) -->
+    <nav id="navbar" class="fixed top-0 left-0 w-full bg-white bg-opacity-95 shadow-md border-b border-gray-100 z-50 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex-shrink-0">
+                    <a href="#home" class="text-2xl font-extrabold tracking-widest text-accent hover:text-teal-600">
+                        NEWPARA
+                    </a>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <a href="#home" class="text-gray-600 hover:bg-gray-100 px-3 py-2 rounded-md text-sm font-medium">Accueil</a>
+                        <a href="#products" class="text-gray-600 hover:bg-gray-100 px-3 py-2 rounded-md text-sm font-medium">Produits</a>
+                        <a href="#about" class="text-gray-600 hover:bg-gray-100 px-3 py-2 rounded-md text-sm font-medium">À Propos</a>
+                        <a href="#contact" class="text-gray-600 hover:bg-gray-100 px-3 py-2 rounded-md text-sm font-medium">Contact</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Image Background -->
+    <section id="home" class="hero-bg h-screen flex items-center justify-center text-center">
+        <div class="bg-white/80 p-8 md:p-12 rounded-xl shadow-2xl max-w-4xl mx-4 backdrop-blur-sm border border-accent/30">
+            <h1 class="text-6xl md:text-8xl font-black text-gray-900 mb-4 drop-shadow-lg tracking-tight">
+                Votre Source de Bien-être
+            </h1>
+            <p class="text-xl md:text-2xl text-gray-700 mb-8 font-light">
+                Suppléments de qualité, beauté naturelle et conseils d'experts.
+            </p>
+            <a href="#products" class="inline-block bg-accent hover-bg-accent text-white font-bold py-3 px-8 rounded-full shadow-lg transition duration-300 uppercase tracking-wider text-lg">
+                Découvrir Notre Gamme
+            </a>
+        </div>
+    </section>
+
+    <!-- About Section - Notre Promesse -->
+    <section id="about" class="py-16 md:py-24 bg-gray-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl font-bold mb-4 text-accent">Notre Promesse : Qualité et Expertise</h2>
+            <p class="text-gray-700 text-lg max-w-3xl mx-auto">
+                **NEWPARA** se consacre à votre santé et votre bien-être. Nous offrons une gamme soigneusement sélectionnée de **produits dermatologiques, nutritionnels et biologiques** provenant de laboratoires de confiance. Notre équipe est là pour vous fournir des conseils personnalisés, vous assurant de trouver exactement ce dont vous avez besoin pour une vie plus saine.
+            </p>
+        </div>
+    </section>
+
+    <!-- Product Categories Section -->
+    <section id="products" class="py-16 md:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-center text-5xl font-extrabold mb-12 text-gray-900">Catégories Phares</h2>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
+                <!-- Category 1: Soins Dermatologiques -->
+                <div class="product-card bg-white p-6 rounded-xl border border-gray-200 shadow-lg text-center">
+                    <img src="https://placehold.co/600x400/b2e5cc/006064?text=SOINS+DERMATOLOGIQUES" onerror="this.src='https://placehold.co/600x400/9ca3af/ffffff?text=Image+Not+Found'" alt="Produits de soins de la peau" class="w-full h-48 object-cover rounded-lg mb-4">
+                    <div class="p-2">
+                        <h4 class="text-2xl font-bold text-gray-900 mb-2">Soins Dermatologiques</h4>
+                        <p class="text-gray-600">Crèmes apaisantes, sérums anti-âge et solutions pour peaux sensibles.</p>
+                        <a href="#" class="mt-4 inline-block text-accent hover:text-teal-700 font-medium">Voir les produits &rarr;</a>
+                    </div>
+                </div>
+                
+                <!-- Category 2: Vitamines & Nutrition -->
+                <div class="product-card bg-white p-6 rounded-xl border border-gray-200 shadow-lg text-center">
+                    <img src="https://placehold.co/600x400/e0f2f1/004d40?text=VITAMINES+ET+SUPPLEMENTS" onerror="this.src='https://placehold.co/600x400/9ca3af/ffffff?text=Image+Not+Found'" alt="Vitamines et suppléments" class="w-full h-48 object-cover rounded-lg mb-4">
+                    <div class="p-2">
+                        <h4 class="text-2xl font-bold text-gray-900 mb-2">Vitamines & Nutrition</h4>
+                        <p class="text-gray-600">Tout, de la Vitamine D aux protéines biologiques et complexes minéraux.</p>
+                        <a href="#" class="mt-4 inline-block text-accent hover:text-teal-700 font-medium">Voir les suppléments &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Category 3: Mère & Bébé -->
+                <div class="product-card bg-white p-6 rounded-xl border border-gray-200 shadow-lg text-center">
+                    <img src="https://placehold.co/600x400/fce7f3/db2777?text=SOINS+BEBE" onerror="this.src='https://placehold.co/600x400/9ca3af/ffffff?text=Image+Not+Found'" alt="Soins Mère et Bébé" class="w-full h-48 object-cover rounded-lg mb-4">
+                    <div class="p-2">
+                        <h4 class="text-2xl font-bold text-gray-900 mb-2">Mère & Bébé</h4>
+                        <p class="text-gray-600">Produits de soins doux, solutions d'alimentation et santé maternelle spécialisée.</p>
+                        <a href="#" class="mt-4 inline-block text-accent hover:text-teal-700 font-medium">Voir les produits &rarr;</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <a href="#" class="inline-block bg-accent hover-bg-accent text-white font-bold py-3 px-10 rounded-full transition duration-300 uppercase tracking-wider text-lg shadow-md">
+                    Découvrir Tous les Produits
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 md:py-24 bg-gray-50">
+        <div class="max-w-md mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-center text-4xl font-bold mb-8 text-accent">Une Question ? Contactez-nous.</h2>
+            <div id="contact-form-container" class="bg-white p-8 rounded-2xl shadow-xl border border-accent/30">
+                <form id="contact-form" class="space-y-4">
+                    <div>
+                        <label for="name" class="block text-sm font-medium text-gray-700 mb-1">Nom Complet</label>
+                        <input type="text" id="name" required class="w-full px-4 py-2 bg-gray-100 border border-gray-300 rounded-lg focus:ring-accent focus:border-accent text-gray-900" placeholder="Votre Nom">
+                    </div>
+                    <div>
+                        <label for="email" class="block text-sm font-medium text-gray-700 mb-1">E-mail</label>
+                        <input type="email" id="email" required class="w-full px-4 py-2 bg-gray-100 border border-gray-300 rounded-lg focus:ring-accent focus:border-accent text-gray-900" placeholder="votre@email.com">
+                    </div>
+                    <div>
+                        <label for="subject" class="block text-sm font-medium text-gray-700 mb-1">Sujet</label>
+                        <select id="subject" required class="w-full px-4 py-2 bg-gray-100 border border-gray-300 rounded-lg focus:ring-accent focus:border-accent text-gray-900">
+                            <option value="">Sélectionner un type de demande</option>
+                            <option value="product">Question sur un produit</option>
+                            <option value="shipping">Expédition & Livraison</option>
+                            <option value="advice">Conseil personnalisé</option>
+                            <option value="other">Autre</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="message" class="block text-sm font-medium text-gray-700 mb-1">Message</label>
+                        <textarea id="message" rows="4" required class="w-full px-4 py-2 bg-gray-100 border border-gray-300 rounded-lg focus:ring-accent focus:border-accent text-gray-900" placeholder="Comment pouvons-nous vous aider ?"></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-accent hover-bg-accent text-white font-bold py-3 rounded-lg transition duration-300 shadow-md mt-4">
+                        Envoyer la Demande
+                    </button>
+                </form>
+
+                <!-- Status message area -->
+                <div id="contact-message" class="mt-4 p-3 hidden rounded-lg text-center text-sm font-medium" role="alert"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Store Info Section -->
+    <footer class="bg-gray-100 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-3 gap-8 text-center md:text-left">
+            
+            <!-- Store Location -->
+            <div>
+                <h4 class="text-xl font-bold mb-3 text-accent">Notre Emplacement</h4>
+                <p class="text-gray-600">
+                    789 Boulevard du Bien-être, Santé Ville, 12345
+                </p>
+                <p class="text-gray-600 mt-1">
+                    Téléphone : (555) 123-4567
+                </p>
+                <p class="text-gray-600 mt-1">
+                    E-mail : support@newpara.com
+                </p>
+            </div>
+
+            <!-- Operating Hours -->
+            <div>
+                <h4 class="text-xl font-bold mb-3 text-accent">Horaires d'Ouverture</h4>
+                <p class="text-gray-600">
+                    Lun - Sam : 9h00 - 19h00
+                </p>
+                <p class="text-gray-600">
+                    Dimanche : 10h00 - 16h00
+                </p>
+                <p class="text-gray-600 mt-1">
+                    Boutique en ligne ouverte 24/7
+                </p>
+            </div>
+
+            <!-- Social Links & Logo -->
+            <div class="md:text-right">
+                <a href="#home" class="text-3xl font-extrabold tracking-widest text-accent hover:text-teal-600 block mb-4">
+                    NPR
+                </a>
+                <div class="flex justify-center md:justify-end space-x-4">
+                    <!-- Placeholder Social Icons (using SVG/Emoji for simplicity) -->
+                    <a href="#" class="text-gray-600 hover:text-accent transition duration-300 text-2xl">
+                        &#x1F4F7; <!-- Appareil photo pour Instagram -->
+                    </a>
+                    <a href="#" class="text-gray-600 hover:text-accent transition duration-300 text-2xl">
+                        &#x2709; <!-- Enveloppe pour Newsletter -->
+                    </a>
+                    <a href="#" class="text-gray-600 hover:text-accent transition duration-300 text-2xl">
+                        &#x1F4CD; <!-- Épingle de localisation pour Carte -->
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="mt-8 pt-6 border-t border-gray-200 text-center text-sm text-gray-500">
+            &copy; 2025 NEWPARA. Propulsé par la Santé.
+        </div>
+    </footer>
+
+    <script>
+        // Handle Contact Form Submission
+        document.getElementById('contact-form').addEventListener('submit', function(event) {
+            event.preventDefault();
+
+            const name = document.getElementById('name').value;
+            const subject = document.getElementById('subject').value;
+            const message = document.getElementById('message').value;
+
+            const messageBox = document.getElementById('contact-message');
+            messageBox.classList.remove('hidden', 'bg-red-500', 'text-white', 'bg-green-500');
+
+            // Simple validation and success message
+            if (!name || !subject || !message) {
+                messageBox.textContent = 'Veuillez remplir tous les champs obligatoires (Nom, Sujet et Message).';
+                messageBox.classList.add('bg-red-500', 'text-white');
+            } else {
+                messageBox.textContent = `Merci, ${name}. Votre demande concernant "${subject}" a été soumise avec succès. Nous vous répondrons par e-mail sous peu.`;
+                messageBox.classList.add('bg-green-500', 'text-white');
+                
+                // Clear the form fields after successful (simulated) submission
+                document.getElementById('name').value = '';
+                document.getElementById('email').value = '';
+                document.getElementById('subject').selectedIndex = 0; // Reset dropdown
+                document.getElementById('message').value = '';
+
+                // Automatically hide the message after a few seconds
+                setTimeout(() => {
+                    messageBox.classList.add('hidden');
+                }, 7000);
+            }
+        });
+
+    </script>
+</body>
+</html>
